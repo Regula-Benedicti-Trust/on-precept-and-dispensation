@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Cite this edition and include the section number when citing a passage."
+title: "On Precept and Dispensation"
+type: book
+authors:
+  - name: "Bernard of Clairvaux"
+preferred-citation:
+  type: book
+  title: "On Precept and Dispensation"
+  authors:
+    - name: "Bernard of Clairvaux"
+  editors:
+    - family-names: Junyor
+      given-names: Brian
+      orcid: https://orcid.org/0009-0007-1068-8119
+  year: 2026
+  version: "1.0"
+  doi: 10.5281/zenodo.25536571
+  publisher:
+    name: Regula Benedicti Trust
+doi: 10.5281/zenodo.25536571
+version: "1.0"
+license: CC-BY-4.0
