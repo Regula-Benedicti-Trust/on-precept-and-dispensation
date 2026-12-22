@@ -14,10 +14,10 @@ preferred-citation:
       given-names: Brian
       orcid: https://orcid.org/0009-0007-1068-8119
   year: 2026
-  version: "1.0"
-  doi: 10.5281/zenodo.25536571
+  version: "1.0.1"
+  doi: 10.5281/zenodo.25542320
   publisher:
     name: Regula Benedicti Trust
-doi: 10.5281/zenodo.25536571
-version: "1.0"
+doi: 10.5281/zenodo.25542320
+version: "1.0.1"
 license: CC-BY-4.0
